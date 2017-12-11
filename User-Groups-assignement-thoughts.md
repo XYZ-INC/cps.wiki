@@ -1,6 +1,6 @@
 User Creation
 
-- When user is created, bu default user should get assigned to certain groups in system. Criteria : 
+- When user is created, by default user should get assigned to certain groups in system. Criteria is as follows: 
 
 1. User should get assigned to CPS Users group. CPS user is low level group which all users should get into system.
 
@@ -16,4 +16,4 @@ b. User should get access to groups based on User attribute like:
 
 - attribute level (e.g. user region belonging to geography like India/US/APAC etc)
 
-- Custom group policy (Plugin based). This will be derived from customization's on groups. 
+3. Custom group policy (Plugin based). This will be derived from customization's on groups. 
